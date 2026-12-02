@@ -20,7 +20,7 @@ In Kiwi, go to **Tools → App updates** to check for a new version. Kiwi downlo
 
 Automatic capture depends on the notifications your payment apps send and Android makes available. Use statement import to fill gaps in your history. Purchases with unclear categories still count toward spending and appear under **Other**.
 
-Receipt photos and item details are stored on the device. For a supported fiscal QR code, Kiwi requests the electronic receipt from the State Tax Service.
+Receipt item details are included in backups. Photos stay on the device by default, with an option to back up compact copies. For a supported fiscal QR code, Kiwi requests the electronic receipt from the State Tax Service.
 
 ## Feedback
 
