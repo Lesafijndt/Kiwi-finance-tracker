@@ -1,0 +1,44 @@
+{
+  "name": "Kiwi Finance Tracker",
+  "identifier": "com.pulse.wallet.ios.source",
+  "subtitle": "Local-first personal finance tracker for iOS (9.2.0)",
+  "description": "Official AltStore & SideStore source for Kiwi Finance Tracker iOS Native Edition.",
+  "iconURL": "https://lesafijndt.github.io/Kiwi-finance-tracker/icons/icon-512.png",
+  "website": "https://lesafijndt.github.io/Kiwi-finance-tracker/",
+  "tintColor": "#165B43",
+  "featuredApps": [
+    "com.pulse.wallet.ios"
+  ],
+  "apps": [
+    {
+      "name": "Kiwi Finance",
+      "bundleIdentifier": "com.pulse.wallet.ios",
+      "developerName": "Kiwi Finance",
+      "subtitle": "Private local-first expense & receipt tracker",
+      "localizedDescription": "Track spending, Moldovan bank SMS & Apple Pay Shortcuts, SFS fiscal receipts, bank statement imports (PDF/CSV/XLSX/OFX/QIF), Subscription Radar, and encrypted KIWI-BACKUP-1 backups compatible with Android.",
+      "iconURL": "https://lesafijndt.github.io/Kiwi-finance-tracker/icons/icon-512.png",
+      "tintColor": "#165B43",
+      "category": "finance",
+      "versions": [
+        {
+          "version": "9.2.0",
+          "buildVersion": "61",
+          "date": "2026-12-29",
+          "localizedDescription": "Kiwi 9.2.0 iOS Dual Edition: full Android KIWI-BACKUP-1 parity, Apple Pay & Bank SMS Shortcuts, SFS receipt scanner, PDF/XLSX/CSV/OFX/QIF statement import, Subscription Radar, and Home Screen widget.",
+          "downloadURL": "https://github.com/Lesafijndt/Kiwi-finance-tracker/releases/download/ios-v9.2.0/Kiwi-Finance-iOS.ipa",
+          "size": 1340196,
+          "sha256": "ece7068d8c6fb4a0c494c294d2cd40f32bd0ad5082a0ccb8f0198e5dce290499",
+          "minOSVersion": "16.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSCameraUsageDescription": "Scan Moldovan SFS fiscal receipt QR codes and receipt photos locally.",
+          "NSFaceIDUsageDescription": "Optionally unlock your local Kiwi Finance ledger with Face ID."
+        }
+      }
+    }
+  ],
+  "news": []
+}
